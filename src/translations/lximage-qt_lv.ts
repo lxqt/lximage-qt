@@ -6,17 +6,17 @@
     <message>
         <location filename="../shortcuts.ui" line="14"/>
         <source>Hidden Shortcuts</source>
-        <translation>Slēptie īsinājumtaustiņi</translation>
+        <translation>Slēptās saīsnes</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="20"/>
         <source>These hard coded shortcuts will be overridden if they are also assigned to other actions in Preferences → Shortcuts.</source>
-        <translation>Šie iekodētie īsinājumtaustiņi tiks ignorēti, ja tie piešķirti arī citām darbībām sadaļā Iestatījumi → Īsinājumtaustiņi.</translation>
+        <translation>Šīs iekodētās saīsnes tiks ignorētas, ja tie piešķirti arī citām darbībām sadaļā Iestatījumi → Saīsnes.</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="34"/>
         <source>Shortcut</source>
-        <translation>Īsinājumtaustiņš</translation>
+        <translation>Saīsne</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="39"/>
@@ -96,7 +96,7 @@
     <message>
         <location filename="../application.cpp" line="105"/>
         <source>Take a screenshot (deprecated, please use screengrab instead)</source>
-        <translation>Uzņemt ekrānuzņēmumu (novecojis, lūdzu, izmantojiet screengrab)</translation>
+        <translation>Uzņemt ekrānattēlu (novecojis, lūdzu, izmantojiet screengrab)</translation>
     </message>
     <message>
         <location filename="../application.cpp" line="114"/>
@@ -106,12 +106,12 @@
     <message>
         <location filename="../application.cpp" line="114"/>
         <source>Take a screenshot and save it to the directory without showing the GUI (deprecated, please use screengrab instead)</source>
-        <translation>Uzņemt ekrānuzņēmumu un saglabāt to mapē DIR, nerādot grafisko saskarni (novecojis, lūdzu, izmantojiet screengrab)</translation>
+        <translation>Uzņemt ekrānattēlu un saglabāt to mapē DIR, nerādot grafisko saskarni (novecojis, lūdzu, izmantojiet screengrab)</translation>
     </message>
     <message>
         <location filename="../application.cpp" line="120"/>
         <source>[FILE1, FILE2,...]</source>
-        <translation>[FAILS1, FAILS2,...]</translation>
+        <translation>[DATNE1, DATNE2,...]</translation>
     </message>
 </context>
 <context>
@@ -157,13 +157,13 @@
     <message>
         <location filename="../mainwindow.cpp" line="540"/>
         <source>Open File</source>
-        <translation>Atvērt failu</translation>
+        <translation>Atvērt datni</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="541"/>
         <location filename="../mainwindow.cpp" line="576"/>
         <source>Image files (%1)</source>
-        <translation>Attēlu faili (%1)</translation>
+        <translation>Attēlu datnes (%1)</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="554"/>
@@ -173,7 +173,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="575"/>
         <source>Save File</source>
-        <translation>Saglabāt failu</translation>
+        <translation>Saglabāt datni</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="725"/>
@@ -229,7 +229,7 @@
         <location filename="../preferencesdialog.cpp" line="75"/>
         <source>Use a modifier key to clear a shortcut
 in the editing mode.</source>
-        <translation>Lai rediģēšanas režīmā notīrītu īsinājumtaustiņu,
+        <translation>Lai rediģēšanas režīmā notīrītu saīsni,
 izmantojiet modificētājtaustiņu.</translation>
     </message>
     <message>
@@ -250,12 +250,12 @@ izmantojiet modificētājtaustiņu.</translation>
     <message>
         <location filename="../preferencesdialog.cpp" line="344"/>
         <source>&lt;b&gt;Warning: Ambiguous shortcut detected!&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Brīdinājums: atrasts neviennozīmīgs īsinājumtaustiņš!&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;Brīdinājums: atrasta neviennozīmīga saīsne!&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.cpp" line="361"/>
         <source>&lt;b&gt;Ambiguous shortcut not accepted.&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Neviennozīmīgs īsinājumtaustiņš netiek pieņemts.&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;Neviennozīmīga saīsne netiek pieņemta.&lt;/b&gt;</translation>
     </message>
 </context>
 <context>
@@ -333,7 +333,7 @@ izmantojiet modificētājtaustiņu.</translation>
     <message>
         <location filename="../mainwindow.ui" line="72"/>
         <source>&amp;Recent Files</source>
-        <translation>&amp;Nesenie faili</translation>
+        <translation>&amp;Nesenās datnes</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="126"/>
@@ -343,7 +343,7 @@ izmantojiet modificētājtaustiņu.</translation>
     <message>
         <location filename="../mainwindow.ui" line="239"/>
         <source>Hidden &amp;Shortcuts</source>
-        <translation>&amp;Slēptie īsinājumtaustiņi</translation>
+        <translation>&amp;Slēptās saīsnes</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="248"/>
@@ -358,7 +358,7 @@ izmantojiet modificētājtaustiņu.</translation>
     <message>
         <location filename="../mainwindow.ui" line="260"/>
         <source>&amp;Reload File</source>
-        <translation>&amp;Pārlādēt failu</translation>
+        <translation>&amp;Pārlādēt datni</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="263"/>
@@ -424,7 +424,7 @@ izmantojiet modificētājtaustiņu.</translation>
         <location filename="../mainwindow.ui" line="341"/>
         <location filename="../mainwindow.ui" line="344"/>
         <source>Next File</source>
-        <translation>Nākamais fails</translation>
+        <translation>Nākamā datne</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="347"/>
@@ -435,7 +435,7 @@ izmantojiet modificētājtaustiņu.</translation>
         <location filename="../mainwindow.ui" line="356"/>
         <location filename="../mainwindow.ui" line="359"/>
         <source>Previous File</source>
-        <translation>Iepriekšējais fails</translation>
+        <translation>Iepriekšējā datne</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="362"/>
@@ -495,7 +495,7 @@ izmantojiet modificētājtaustiņu.</translation>
     <message>
         <location filename="../mainwindow.ui" line="439"/>
         <source>First File</source>
-        <translation>Pirmais fails</translation>
+        <translation>Pirmā datne</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="442"/>
@@ -505,7 +505,7 @@ izmantojiet modificētājtaustiņu.</translation>
     <message>
         <location filename="../mainwindow.ui" line="451"/>
         <source>Last File</source>
-        <translation>Pēdējais fails</translation>
+        <translation>Pēdējā datne</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="454"/>
@@ -535,7 +535,7 @@ izmantojiet modificētājtaustiņu.</translation>
     <message>
         <location filename="../mainwindow.ui" line="487"/>
         <source>Capture Screenshot</source>
-        <translation>Uzņemt ekrānuzņēmumu</translation>
+        <translation>Uzņemt ekrānattēlu</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="495"/>
@@ -590,7 +590,7 @@ izmantojiet modificētājtaustiņu.</translation>
     <message>
         <location filename="../mainwindow.ui" line="563"/>
         <source>File Properties</source>
-        <translation>Faila īpašības</translation>
+        <translation>Datnes īpašības</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="572"/>
@@ -738,12 +738,12 @@ izmantojiet modificētājtaustiņu.</translation>
     <message>
         <location filename="../mainwindow.ui" line="765"/>
         <source>&amp;By File Name</source>
-        <translation>Pēc faila &amp;nosaukuma</translation>
+        <translation>Pēc datnes &amp;nosaukuma</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="768"/>
         <source>By File Name</source>
-        <translation>Pēc faila nosaukuma</translation>
+        <translation>Pēc datnes nosaukuma</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="776"/>
@@ -768,22 +768,22 @@ izmantojiet modificētājtaustiņu.</translation>
     <message>
         <location filename="../mainwindow.ui" line="798"/>
         <source>By File &amp;Size</source>
-        <translation>Pēc faila iz&amp;mēra</translation>
+        <translation>Pēc datnes iz&amp;mēra</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="801"/>
         <source>By File Size</source>
-        <translation>Pēc faila izmēra</translation>
+        <translation>Pēc datnes izmēra</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="809"/>
         <source>By File &amp;Type</source>
-        <translation>Pēc faila &amp;tipa</translation>
+        <translation>Pēc datnes &amp;tipa</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="812"/>
         <source>By File Type</source>
-        <translation>Pēc faila tipa</translation>
+        <translation>Pēc datnes tipa</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="817"/>
@@ -823,7 +823,7 @@ izmantojiet modificētājtaustiņu.</translation>
     <message>
         <location filename="../mainwindow.ui" line="63"/>
         <source>&amp;File</source>
-        <translation>&amp;Fails</translation>
+        <translation>&amp;Datne</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="101"/>
@@ -866,7 +866,7 @@ izmantojiet modificētājtaustiņu.</translation>
     <message>
         <location filename="../preferencesdialog.ui" line="53"/>
         <source>Thumbnailer file size limit:</source>
-        <translation>Sīktēlu veidotāja faila izmēra ierobežojums:</translation>
+        <translation>Sīktēlu veidotāja datnes izmēra ierobežojums:</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="151"/>
@@ -881,7 +881,7 @@ izmantojiet modificētājtaustiņu.</translation>
     <message>
         <location filename="../preferencesdialog.ui" line="43"/>
         <source>Maximum number of recent files:</source>
-        <translation>Maksimālais neseno failu skaits:</translation>
+        <translation>Maksimālais neseno datņu skaits:</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="228"/>
@@ -916,7 +916,7 @@ izmantojiet modificētājtaustiņu.</translation>
     <message>
         <location filename="../preferencesdialog.ui" line="86"/>
         <source>Use system Trash (and do not prompt)</source>
-        <translation>Izmantot sistēmas miskasti (un nejautāt)</translation>
+        <translation>Izmantot sistēmas atkritni (un nejautāt)</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="94"/>
@@ -1004,7 +1004,7 @@ Lai redzētu efektu, pārlādējiet pašreizējo attēlu.</translation>
     <message>
         <location filename="../preferencesdialog.ui" line="271"/>
         <source>Shortcuts</source>
-        <translation>Īsinājumtaustiņi</translation>
+        <translation>Saīsnes</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="290"/>
@@ -1014,7 +1014,7 @@ Lai redzētu efektu, pārlādējiet pašreizējo attēlu.</translation>
     <message>
         <location filename="../preferencesdialog.ui" line="295"/>
         <source>Shortcut</source>
-        <translation>Īsinājumtaustiņš</translation>
+        <translation>Saīsne</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="303"/>
@@ -1085,12 +1085,12 @@ Lai redzētu efektu, pārlādējiet pašreizējo attēlu.</translation>
     <message>
         <location filename="../screenshotdialog.ui" line="14"/>
         <source>Screenshot</source>
-        <translation>Ekrānuzņēmums</translation>
+        <translation>Ekrānattēls</translation>
     </message>
     <message>
         <location filename="../screenshotdialog.ui" line="27"/>
         <source>Take a screenshot</source>
-        <translation>Uzņemt ekrānuzņēmumu</translation>
+        <translation>Uzņemt ekrānattēlu</translation>
     </message>
     <message>
         <location filename="../screenshotdialog.ui" line="34"/>
