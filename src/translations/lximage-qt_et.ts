@@ -1019,7 +1019,7 @@ Tulemuse nägemiseks laadi pilt uuesti.</translation>
     <message>
         <location filename="../preferencesdialog.ui" line="303"/>
         <source>Default</source>
-        <translation>Vaikimisi väärtused</translation>
+        <translation>Vaikimisi</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="24"/>
