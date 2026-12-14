@@ -30,15 +30,9 @@ find_package(Qt6SvgWidgets ${QT_MINIMUM_VERSION} REQUIRED)
 find_package(Qt6Svg ${QT_MINIMUM_VERSION} REQUIRED)
 find_package(fm-qt6 ${LIBFMQT_MINIMUM_VERSION} REQUIRED)
 find_package(Exif REQUIRED)
-message(STATUS "Building with Qt ${Qt6Core_VERSION}")
-
-# TODO: make the X11 stuff optional.
-# for screenshot support
 find_package(X11 REQUIRED)
 
-find_package(PkgConfig REQUIRED)
-# Xfixes is needed to capture the mouse cursor image
-pkg_check_modules(XFIXES REQUIRED xfixes)
+message(STATUS "Building with Qt ${Qt6Core_VERSION}")
 
 # add src subdirectory
 add_subdirectory(src)
