@@ -1,8 +1,3 @@
-include_directories(
-    ${X11_INCLUDE_DIR}
-    ${XFIXES_INCLUDE_DIRS}
-)
-
 set(lximage-qt_SRCS
     lximage-qt.cpp
     mainwindow.cpp
@@ -89,8 +84,8 @@ target_link_libraries(lximage-qt
     fm-qt6
     ${QT_LIBRARIES}
     ${EXIF_LIBRARIES}
-    ${X11_LIBRARIES}
-    ${XFIXES_LDFLAGS}
+    X11::X11
+    X11::Xfixes
 )
 
 install(TARGETS lximage-qt RUNTIME DESTINATION "${CMAKE_INSTALL_BINDIR}")
