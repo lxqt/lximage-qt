@@ -3,12 +3,6 @@ include_directories(
     ${XFIXES_INCLUDE_DIRS}
 )
 
-# For some unknown reasons these are required for build on FreeBSD
-link_directories(
-    ${QT_LIBRARY_DIR}
-    ${GLIB_LIBRARY_DIRS}
-)
-
 set(lximage-qt_SRCS
     lximage-qt.cpp
     mainwindow.cpp
