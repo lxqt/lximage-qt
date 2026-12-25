@@ -26,7 +26,7 @@
 
 using namespace LxImage;
 
-SaveImageJob::SaveImageJob(const QImage & image, const Fm::FilePath & filePath):
+SaveImageJob::SaveImageJob(const QImage & image, const Fm::FilePath & filePath) :
   path_{filePath},
   image_{image},
   failed_{true}

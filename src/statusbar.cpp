@@ -28,7 +28,7 @@
 
 namespace LxImage {
 
-Label::Label(QWidget* parent, Qt::WindowFlags f):
+Label::Label(QWidget* parent, Qt::WindowFlags f) :
   QLabel(parent, f),
   lastWidth_(0) {
   setSizePolicy(QSizePolicy::Preferred, QSizePolicy::Preferred);

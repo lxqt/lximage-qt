@@ -34,7 +34,7 @@ class Settings;
 class KeySequenceEdit : public QKeySequenceEdit {
   Q_OBJECT
 public:
-  KeySequenceEdit(QWidget* parent = nullptr): QKeySequenceEdit(parent) {}
+  KeySequenceEdit(QWidget* parent = nullptr) : QKeySequenceEdit(parent) {}
 
 protected:
   virtual void keyPressEvent(QKeyEvent* event);

@@ -58,7 +58,7 @@
 
 using namespace LxImage;
 
-MainWindow::MainWindow():
+MainWindow::MainWindow() :
   QMainWindow(),
   contextMenu_(new QMenu(this)),
   slideShowTimer_(nullptr),

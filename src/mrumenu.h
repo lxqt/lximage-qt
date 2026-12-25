@@ -36,7 +36,7 @@ class MruMenu : public QMenu
 
 public:
 
-    explicit MruMenu(QWidget *parent = Q_NULLPTR);
+    explicit MruMenu(QWidget *parent = nullptr);
 
     /**
      * @brief Add an item to the MRU list
