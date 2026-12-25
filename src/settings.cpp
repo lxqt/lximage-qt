@@ -29,7 +29,7 @@ using namespace LxImage;
 inline static QString sortColumnToString(Fm::FolderModel::ColumnId value);
 inline static Fm::FolderModel::ColumnId sortColumnFromString(const QString& str);
 
-Settings::Settings():
+Settings::Settings() :
   useFallbackIconTheme_(QIcon::themeName().isEmpty() || QIcon::themeName() == QLatin1String("hicolor")),
   solidBg_(true),
   bgColor_(255, 255, 255),

@@ -27,7 +27,7 @@
 
 using namespace LxImage;
 
-LoadImageJob::LoadImageJob(const Fm::FilePath & filePath):
+LoadImageJob::LoadImageJob(const Fm::FilePath & filePath) :
   path_{filePath} {
 }
 
