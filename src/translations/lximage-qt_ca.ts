@@ -187,7 +187,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="897"/>
         <source>[*]%1 (Loading...) - Image Viewer</source>
-        <translation>[*]%1 (s&apos;està carregant...) - Visualitzador d&apos;imatges</translation>
+        <translation>[*]%1 (Es carrega...) - Visualitzador d&apos;imatges</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="903"/>
