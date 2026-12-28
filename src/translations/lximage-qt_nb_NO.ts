@@ -78,7 +78,7 @@
     <message>
         <location filename="../shortcuts.ui" line="92"/>
         <source>Home</source>
-        <translation type="unfinished">Hjem</translation>
+        <translation>Home</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="95"/>
@@ -818,7 +818,7 @@ i redigeringsmodus.</translation>
     <message>
         <location filename="../mainwindow.ui" line="849"/>
         <source>Solid Background</source>
-        <translation type="unfinished"></translation>
+        <translation>Ensfarget bakgrunn</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="63"/>
@@ -953,12 +953,13 @@ i redigeringsmodus.</translation>
         <location filename="../preferencesdialog.ui" line="190"/>
         <source>May work only with images which have valid color spaces.
 Reload current image to see the effect.</source>
-        <translation type="unfinished"></translation>
+        <translation>Fungerer kanskje bare med bilder som har gyldige fargerom.
+Last inn det aktuelle bildet på nytt for å se effekten.</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="183"/>
         <source>Color space:</source>
-        <translation type="unfinished"></translation>
+        <translation>Fargerom:</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="195"/>
@@ -973,7 +974,7 @@ Reload current image to see the effect.</source>
     <message>
         <location filename="../preferencesdialog.ui" line="205"/>
         <source>Linear sRGB (linear gamma)</source>
-        <translation type="unfinished"></translation>
+        <translation>Lineær sRGB (lineær gamma)</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="210"/>
@@ -993,12 +994,12 @@ Reload current image to see the effect.</source>
     <message>
         <location filename="../preferencesdialog.ui" line="242"/>
         <source>Solid background by default</source>
-        <translation type="unfinished"></translation>
+        <translation>Ensfarget bakgrunn som standard</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="263"/>
         <source>Smooth images on zooming</source>
-        <translation type="unfinished">Myk opp bilder ved forstørrelse</translation>
+        <translation>Jevne ut bilder ved zooming</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="271"/>
