@@ -28,7 +28,7 @@
 using namespace LxImage;
 
 
-ResizeImageDialog::ResizeImageDialog(QWidget* parent):
+ResizeImageDialog::ResizeImageDialog(QWidget* parent) :
   QDialog(parent) {
 
   ui.setupUi(this);

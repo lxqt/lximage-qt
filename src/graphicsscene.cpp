@@ -24,7 +24,7 @@
 
 namespace LxImage {
 
-GraphicsScene::GraphicsScene(QObject *parent):
+GraphicsScene::GraphicsScene(QObject *parent) :
   QGraphicsScene (parent) {
 }
 

@@ -57,8 +57,9 @@ bool Delegate::eventFilter(QObject* object, QEvent* event) {
   }
   return QStyledItemDelegate::eventFilter(object, event);
 }
+
 /*************************/
-PreferencesDialog::PreferencesDialog(QWidget* parent):
+PreferencesDialog::PreferencesDialog(QWidget* parent) :
   QDialog(parent) {
   ui.setupUi(this);
   setAttribute(Qt::WA_DeleteOnClose);

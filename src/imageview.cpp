@@ -40,7 +40,7 @@
 
 namespace LxImage {
 
-ImageView::ImageView(QWidget* parent):
+ImageView::ImageView(QWidget* parent) :
   QGraphicsView(parent),
   scene_(new GraphicsScene(this)),
   imageItem_(new QGraphicsRectItem()),

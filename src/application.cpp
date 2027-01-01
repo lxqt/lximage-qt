@@ -32,7 +32,7 @@ using namespace LxImage;
 static const char* serviceName = "org.lxqt.LxImage";
 static const char* ifaceName = "org.lxqt.LxImage.Application";
 
-Application::Application(int& argc, char** argv):
+Application::Application(int& argc, char** argv) :
   QApplication(argc, argv),
   libFm(),
   windowCount_(0) {
@@ -132,7 +132,6 @@ bool Application::parseCommandLineArgs() {
     QFileInfo info(arg);
     paths.push_back(info.absoluteFilePath());
   }
-
 
   //silent no-gui screenshot
   if(isX11) {

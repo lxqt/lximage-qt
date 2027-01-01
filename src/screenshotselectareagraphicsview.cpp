@@ -56,5 +56,5 @@ void ScreenshotSelectAreaGraphicsView::mouseReleaseEvent(QMouseEvent *event)
 {
   // NOTE: "QRectF::toRect()" gives a QRect that does not include the right and bottom edges.
   // Therefore, we need to grow it by one pixel to the right and bottom.
-  Q_EMIT selectedArea(QRectF(p0_,event->position()).normalized().toRect().marginsAdded(QMargins(0 , 0, 1, 1)));
+  Q_EMIT selectedArea(QRectF(p0_,event->position()).normalized().toRect().marginsAdded(QMargins(0, 0, 1, 1)));
 }
