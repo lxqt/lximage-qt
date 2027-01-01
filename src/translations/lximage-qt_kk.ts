@@ -6,17 +6,17 @@
     <message>
         <location filename="../shortcuts.ui" line="14"/>
         <source>Hidden Shortcuts</source>
-        <translation>Жасырын жарлықтар</translation>
+        <translation>Жасырын пернелер тіркесімдері</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="20"/>
         <source>These hard coded shortcuts will be overridden if they are also assigned to other actions in Preferences → Shortcuts.</source>
-        <translation>Егер олар Баптаулар → Жарлықтар бөлімінде басқа әрекеттерге де тағайындалса, бұл бағдарламаланған жарлықтар қайта жазылады.</translation>
+        <translation>Бұл кірістірілген тіркесімдер «Баптаулар → Пернелер тіркесімдері» бөлімінде басқа әрекеттерге тағайындалса, жаңа тағайындаулар қолданылады.</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="34"/>
         <source>Shortcut</source>
-        <translation>Жарлық</translation>
+        <translation>Пернелер тіркесімі</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="39"/>
@@ -91,7 +91,7 @@
     <message>
         <location filename="../application.cpp" line="97"/>
         <source>Start in fullscreen (can be useful with tiling window managers)</source>
-        <translation>Толық экранда бастау (плиткалы терезе менеджерлерімен пайдалы болуы мүмкін)</translation>
+        <translation>Толық экранда іске қосу (терезелерді қатарлап орналастыратын басқарушылармен пайдалы болуы мүмкін)</translation>
     </message>
     <message>
         <location filename="../application.cpp" line="105"/>
@@ -101,7 +101,7 @@
     <message>
         <location filename="../application.cpp" line="114"/>
         <source>DIR</source>
-        <translation>Бума</translation>
+        <translation>БУМА</translation>
     </message>
     <message>
         <location filename="../application.cpp" line="114"/>
@@ -111,7 +111,7 @@
     <message>
         <location filename="../application.cpp" line="120"/>
         <source>[FILE1, FILE2,...]</source>
-        <translation>[Файл1, Файл2,...]</translation>
+        <translation>[ФАЙЛ1, ФАЙЛ2,...]</translation>
     </message>
 </context>
 <context>
@@ -119,7 +119,7 @@
     <message>
         <location filename="../upload/imgbbupload.cpp" line="44"/>
         <source>unknown error response</source>
-        <translation>белгісіз қате жауабы</translation>
+        <translation>белгісіз қате хабары</translation>
     </message>
 </context>
 <context>
@@ -127,7 +127,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="301"/>
         <source>About</source>
-        <translation>Туралы</translation>
+        <translation>Бағдарлама туралы</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="303"/>
@@ -187,22 +187,22 @@
     <message>
         <location filename="../mainwindow.cpp" line="897"/>
         <source>[*]%1 (Loading...) - Image Viewer</source>
-        <translation>[*]%1 (Жүктелуде...) - Суреттерді қарау құралы</translation>
+        <translation>[*]%1 (Жүктелуде...) - Сурет қарау құралы</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="903"/>
         <source>[*]%1 (Failed to Load) - Image Viewer</source>
-        <translation>[*]%1 (Жүктеу сәтсіз аяқталды) - Суреттерді қарау құралы</translation>
+        <translation>[*]%1 (Жүктеу сәтсіз аяқталды) - Сурет қарау құралы</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="909"/>
         <source>[*]%1 - Image Viewer</source>
-        <translation>[*]%1 - Суреттерді қарау құралы</translation>
+        <translation>[*]%1 - Сурет қарау құралы</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="978"/>
         <source>[*]Image Viewer</source>
-        <translation>[*] Суреттерді қарау құралы</translation>
+        <translation>[*]Сурет қарау құралы</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1395"/>
@@ -229,8 +229,8 @@
         <location filename="../preferencesdialog.cpp" line="75"/>
         <source>Use a modifier key to clear a shortcut
 in the editing mode.</source>
-        <translation>Түзету режимінде жарлықты тазарту үшін
-түрлендіргіш пернесін пайдаланыңыз.</translation>
+        <translation>Пернелер тіркесімін тазарту үшін
+түзету режимінде модификатор пернесін басыңыз.</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.cpp" line="216"/>
@@ -250,12 +250,12 @@ in the editing mode.</source>
     <message>
         <location filename="../preferencesdialog.cpp" line="344"/>
         <source>&lt;b&gt;Warning: Ambiguous shortcut detected!&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Ескерту: Түсініксіз жарлық анықталды!&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;Ескерту: Пернелер тіркесімі бірнеше әрекетке сәйкес келеді!&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.cpp" line="361"/>
         <source>&lt;b&gt;Ambiguous shortcut not accepted.&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Түсініксіз жарлық қабылданбады.&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;Бірнеше әрекетке сәйкес келетін пернелер тіркесімі қабылданбады.&lt;/b&gt;</translation>
     </message>
 </context>
 <context>
@@ -312,12 +312,12 @@ in the editing mode.</source>
     <message>
         <location filename="../mainwindow.ui" line="14"/>
         <source>Image Viewer</source>
-        <translation>Сурет қараушы</translation>
+        <translation>Сурет қарау құралы</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="234"/>
         <source>&amp;About</source>
-        <translation>Осы тур&amp;алы</translation>
+        <translation>Бағдарлама &amp;туралы</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="214"/>
@@ -328,7 +328,7 @@ in the editing mode.</source>
     <message>
         <location filename="../mainwindow.ui" line="67"/>
         <source>Open &amp;With...</source>
-        <translation>Көмегімен &amp;ашу...</translation>
+        <translation>Басқа қолданбамен &amp;ашу...</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="72"/>
@@ -343,7 +343,7 @@ in the editing mode.</source>
     <message>
         <location filename="../mainwindow.ui" line="239"/>
         <source>Hidden &amp;Shortcuts</source>
-        <translation>Жасырын &amp;жарлықтар</translation>
+        <translation>Жасырын &amp;пернелер тіркесімдері</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="248"/>
@@ -378,7 +378,7 @@ in the editing mode.</source>
     <message>
         <location filename="../mainwindow.ui" line="284"/>
         <source>Save &amp;As</source>
-        <translation>Қалайша с&amp;ақтау</translation>
+        <translation>Басқаша &amp;сақтау</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="287"/>
@@ -525,7 +525,7 @@ in the editing mode.</source>
     <message>
         <location filename="../mainwindow.ui" line="475"/>
         <source>Flip &amp;Horizontally</source>
-        <translation>&amp;Горизонталды айналдыру</translation>
+        <translation>&amp;Горизонталды шағылыстыру</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="478"/>
@@ -535,7 +535,7 @@ in the editing mode.</source>
     <message>
         <location filename="../mainwindow.ui" line="487"/>
         <source>Capture Screenshot</source>
-        <translation>Экран суретін түсіру</translation>
+        <translation>Скриншот түсіру</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="495"/>
@@ -550,7 +550,7 @@ in the editing mode.</source>
     <message>
         <location filename="../mainwindow.ui" line="507"/>
         <source>Flip &amp;Vertically</source>
-        <translation>&amp;Вертикалды түрде аудару</translation>
+        <translation>&amp;Вертикалды шағылыстыру</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="510"/>
@@ -625,12 +625,12 @@ in the editing mode.</source>
     <message>
         <location filename="../mainwindow.ui" line="610"/>
         <source>No Tool</source>
-        <translation>Сайман жоқ</translation>
+        <translation>Сайман таңдалмаған</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="613"/>
         <source>Deselect all drawing tools</source>
-        <translation>Барлық сурет салу саймандарын таңдаудан бас тарту</translation>
+        <translation>Сурет салу сайманын таңдаудан бас тарту</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="625"/>
@@ -650,7 +650,7 @@ in the editing mode.</source>
     <message>
         <location filename="../mainwindow.ui" line="643"/>
         <source>Draw a hollow rectangle</source>
-        <translation>Іші бос тіктөртбұрыш салу</translation>
+        <translation>Қуыс тіктөртбұрыш салу</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="655"/>
@@ -660,17 +660,17 @@ in the editing mode.</source>
     <message>
         <location filename="../mainwindow.ui" line="658"/>
         <source>Draw a hollow circle</source>
-        <translation>Іші бос шеңберді салу</translation>
+        <translation>Қуыс шеңбер салу</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="670"/>
         <source>Draw Number</source>
-        <translation>Санды салу</translation>
+        <translation>Сан салу</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="673"/>
         <source>Draw incrementing numbers</source>
-        <translation>Өспелі сандарды салу</translation>
+        <translation>Сандарды өсу ретімен салу</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="681"/>
@@ -702,7 +702,7 @@ in the editing mode.</source>
         <location filename="../mainwindow.ui" line="717"/>
         <location filename="../mainwindow.ui" line="720"/>
         <source>Show Outline</source>
-        <translation>Құрылымды көрсету</translation>
+        <translation>Сурет жиегін көрсету</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="723"/>
@@ -712,12 +712,12 @@ in the editing mode.</source>
     <message>
         <location filename="../mainwindow.ui" line="731"/>
         <source>Copy Pa&amp;th</source>
-        <translation>Жолды &amp;көшіру</translation>
+        <translation>Файл жолын &amp;көшіру</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="734"/>
         <source>Copy path</source>
-        <translation>Жолды көшіру</translation>
+        <translation>Файл жолын көшіру</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="742"/>
@@ -738,32 +738,32 @@ in the editing mode.</source>
     <message>
         <location filename="../mainwindow.ui" line="765"/>
         <source>&amp;By File Name</source>
-        <translation>Файл &amp;аты бойынша</translation>
+        <translation>Файл &amp;атауы бойынша</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="768"/>
         <source>By File Name</source>
-        <translation>Файл аты бойынша</translation>
+        <translation>Файл атауы бойынша</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="776"/>
         <source>By &amp;Modification Time</source>
-        <translation>Өзгерту &amp;уақыты бойынша</translation>
+        <translation>Өзгертілген &amp;уақыты бойынша</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="779"/>
         <source>By Modification Time</source>
-        <translation>Өзгерту уақыты бойынша</translation>
+        <translation>Өзгертілген уақыты бойынша</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="787"/>
         <source>By C&amp;reation Time</source>
-        <translation>Жа&amp;сау уақыты бойынша</translation>
+        <translation>&amp;Жасалған уақыты бойынша</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="790"/>
         <source>By Creation Time</source>
-        <translation>Жасау уақыты бойынша</translation>
+        <translation>Жасалған уақыты бойынша</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="798"/>
@@ -793,7 +793,7 @@ in the editing mode.</source>
     <message>
         <location filename="../mainwindow.ui" line="820"/>
         <source>Ctrl+Right</source>
-        <translation>Ctrl+Оң жақ</translation>
+        <translation>Ctrl+Right</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="825"/>
@@ -803,7 +803,7 @@ in the editing mode.</source>
     <message>
         <location filename="../mainwindow.ui" line="828"/>
         <source>Ctrl+Left</source>
-        <translation>Ctrl+Сол жақ</translation>
+        <translation>Ctrl+Left</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="833"/>
@@ -866,7 +866,7 @@ in the editing mode.</source>
     <message>
         <location filename="../preferencesdialog.ui" line="53"/>
         <source>Thumbnailer file size limit:</source>
-        <translation>Нобайлар жасаушы файл өлшемінің шегі:</translation>
+        <translation>Нобай жасалатын файл өлшемінің шегі:</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="151"/>
@@ -881,7 +881,7 @@ in the editing mode.</source>
     <message>
         <location filename="../preferencesdialog.ui" line="43"/>
         <source>Maximum number of recent files:</source>
-        <translation>Соңғы файлдардың максималды саны:</translation>
+        <translation>Жуырдағы файлдардың ең көп саны:</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="228"/>
@@ -896,12 +896,12 @@ in the editing mode.</source>
     <message>
         <location filename="../preferencesdialog.ui" line="134"/>
         <source>Show annotations toolbar by default</source>
-        <translation>Әдепкі бойынша аңдатпалар панелін көрсету</translation>
+        <translation>Әдепкі бойынша аңдатпалар саймандар панелін көрсету</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="256"/>
         <source>Fit images when navigating</source>
-        <translation>Навигация кезінде суреттерді өлшемге сыйғызу</translation>
+        <translation>Келесі не алдыңғы суретке өткенде суретті терезеге сыйдыру</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="60"/>
@@ -911,12 +911,12 @@ in the editing mode.</source>
     <message>
         <location filename="../preferencesdialog.ui" line="76"/>
         <source>Thumbnail image dimensions:</source>
-        <translation>Нобай суретінің өлшемдері:</translation>
+        <translation>Нобай өлшемдері:</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="86"/>
         <source>Use system Trash (and do not prompt)</source>
-        <translation>Жүйелік қоқыс шелегін қолдану (және сұрамау)</translation>
+        <translation>Файлды растау сұрамай қоқыс шелегіне жылжыту</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="94"/>
@@ -926,22 +926,22 @@ in the editing mode.</source>
     <message>
         <location filename="../preferencesdialog.ui" line="103"/>
         <source>Show thumbnails dock by default</source>
-        <translation>Үнсіз келісім бойынша нобайлар панелін көрсету</translation>
+        <translation>Әдепкі бойынша нобайлар панелін көрсету</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="113"/>
         <source>Show Exif data dock by default</source>
-        <translation>Үнсіз келісім бойынша Exif деректер панелін көрсету</translation>
+        <translation>Әдепкі бойынша EXIF деректер панелін көрсету</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="120"/>
         <source>Show menubar by default</source>
-        <translation>Үнсіз келісім бойынша мәзір жолағын көрсету</translation>
+        <translation>Әдепкі бойынша мәзір жолағын көрсету</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="127"/>
         <source>Show main toolbar by default</source>
-        <translation>Үнсіз келісім бойынша негізгі саймандар панелін көрсету</translation>
+        <translation>Әдепкі бойынша негізгі саймандар панелін көрсету</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="142"/>
@@ -953,8 +953,8 @@ in the editing mode.</source>
         <location filename="../preferencesdialog.ui" line="190"/>
         <source>May work only with images which have valid color spaces.
 Reload current image to see the effect.</source>
-        <translation>Тек жарамды түс кеңістіктері бар суреттермен жұмыс істеуі мүмкін.
-Әсерін көру үшін ағымдағы суретті қайта жүктеңіз.</translation>
+        <translation>Тек жарамды түс кеңістігі бар суреттерге әсер етуі мүмкін.
+Өзгерісті көру үшін ағымдағы суретті қайта жүктеңіз.</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="183"/>
@@ -964,12 +964,12 @@ Reload current image to see the effect.</source>
     <message>
         <location filename="../preferencesdialog.ui" line="195"/>
         <source>None</source>
-        <translation>Ешқайсысы</translation>
+        <translation>Жоқ</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="200"/>
         <source>sRGB (supported by most monitors)</source>
-        <translation>sRGB (көптеген мониторлармен қолдау көрсетіледі)</translation>
+        <translation>sRGB (көптеген монитор қолдайды)</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="205"/>
@@ -994,7 +994,7 @@ Reload current image to see the effect.</source>
     <message>
         <location filename="../preferencesdialog.ui" line="242"/>
         <source>Solid background by default</source>
-        <translation>Үнсіз келісім бойынша біртұтас фон</translation>
+        <translation>Әдепкі бойынша тұтас фон</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="263"/>
@@ -1004,7 +1004,7 @@ Reload current image to see the effect.</source>
     <message>
         <location filename="../preferencesdialog.ui" line="271"/>
         <source>Shortcuts</source>
-        <translation>Жарлықтар</translation>
+        <translation>Пернелер тіркесімдері</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="290"/>
@@ -1014,12 +1014,12 @@ Reload current image to see the effect.</source>
     <message>
         <location filename="../preferencesdialog.ui" line="295"/>
         <source>Shortcut</source>
-        <translation>Жарлық</translation>
+        <translation>Пернелер тіркесімі</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="303"/>
         <source>Default</source>
-        <translation>Әдеттегі</translation>
+        <translation>Әдепкі</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="24"/>
@@ -1077,7 +1077,7 @@ Reload current image to see the effect.</source>
     <message>
         <location filename="../resizeimagedialog.ui" line="174"/>
         <source>Keep aspect ratio</source>
-        <translation>Жақтар ара қатынасын сақтау</translation>
+        <translation>Жақтарының арақатынасын сақтау</translation>
     </message>
 </context>
 <context>
@@ -1115,12 +1115,12 @@ Reload current image to see the effect.</source>
     <message>
         <location filename="../screenshotdialog.ui" line="67"/>
         <source>Include mouse cursor</source>
-        <translation>Тышқан курсорын қосу</translation>
+        <translation>Тышқан курсорын қоса түсіру</translation>
     </message>
     <message>
         <location filename="../screenshotdialog.ui" line="74"/>
         <source> sec</source>
-        <translation> сек</translation>
+        <translation> с</translation>
     </message>
     <message>
         <location filename="../screenshotdialog.ui" line="91"/>
@@ -1130,7 +1130,7 @@ Reload current image to see the effect.</source>
     <message>
         <location filename="../screenshotdialog.ui" line="101"/>
         <source>Include window title and frame</source>
-        <translation>Терезе атауы мен жиегін қосу</translation>
+        <translation>Терезе атауы мен жақтауын қоса түсіру</translation>
     </message>
 </context>
 <context>
@@ -1143,7 +1143,7 @@ Reload current image to see the effect.</source>
     <message>
         <location filename="../upload/uploaddialog.ui" line="39"/>
         <source>Copy</source>
-        <translation>Көшіріп алу</translation>
+        <translation>Көшіру</translation>
     </message>
 </context>
 </TS>

@@ -1004,17 +1004,17 @@ Reload current image to see the effect.</source>
     <message>
         <location filename="../preferencesdialog.ui" line="271"/>
         <source>Shortcuts</source>
-        <translation>მალსახმობი</translation>
+        <translation>მალსახმობები</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="290"/>
         <source>Action</source>
-        <translation>პარამეტრები</translation>
+        <translation>ქმედება</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="295"/>
         <source>Shortcut</source>
-        <translation>მალმხმობი</translation>
+        <translation>მალსახმობი</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.ui" line="303"/>
